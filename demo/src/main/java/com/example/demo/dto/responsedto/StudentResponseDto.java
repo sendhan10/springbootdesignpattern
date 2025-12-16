@@ -18,5 +18,6 @@ public class StudentResponseDto {
     }
 
     public void setPassword(String password) {
+
     }
 }
