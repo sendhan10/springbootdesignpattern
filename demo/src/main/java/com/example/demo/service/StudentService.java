@@ -7,10 +7,9 @@ import java.util.List;
 
 public interface StudentService {
 
-
     void createStudent(StudentRequestDto studentRequestDto);
 
-    void createStudent(String name, String email);
+    List<StudentResponseDto> getStudents();
 
-    List<StudentResponseDto> getStudent(StudentResponseDto studentResponseDto);
+    StudentResponseDto getStudentById(Integer id);
 }
